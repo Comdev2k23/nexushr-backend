@@ -1,0 +1,1 @@
+NexusHR is a modular Human Resource Management System (HRMS) backend API designed to handle the core operational workflows of a company. Built using Django and Django REST Framework (DRF), the architecture decouples distinct HR domains into isolated, reusable applications to ensure scalability, ease of testing, and strict data separation.
